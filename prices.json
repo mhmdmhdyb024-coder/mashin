@@ -1,0 +1,22 @@
+{
+ "rates": {
+  "EUR": 1,
+  "USD": 1.1,
+  "IRR": 1000000
+ },
+ "note": "نرخ‌ها نمونه و قابل ویرایش‌اند؛ زنده نیستند",
+ "extras": {
+  "Manufacturing": 30000,
+  "Assembly labor": 12000,
+  "Engineering": 25000,
+  "Testing": 15000
+ },
+ "options": {
+  "paint": 2500,
+  "roof": 900,
+  "wheel": 1200,
+  "interior": 1500,
+  "led": 400,
+  "caliper": 300
+ }
+}

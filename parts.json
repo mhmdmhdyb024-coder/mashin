@@ -1,0 +1,287 @@
+[
+ {
+  "id": "body",
+  "fa": "بدنه",
+  "en": "Body panels",
+  "cat": "body",
+  "price": 18000,
+  "qty": 1,
+  "off": [
+   0,
+   1.4,
+   0
+  ],
+  "desc": "پوسته آیرودینامیک",
+  "status": "estimated",
+  "source": "برآورد مفهومی، نه قیمت تأمین‌کننده",
+  "currency": "EUR",
+  "compatible": "X-01",
+  "spec": "پوسته آیرودینامیک"
+ },
+ {
+  "id": "glass",
+  "fa": "کابین و سقف",
+  "en": "Canopy",
+  "cat": "body",
+  "price": 4200,
+  "qty": 1,
+  "off": [
+   0,
+   2.3,
+   0
+  ],
+  "desc": "شیشه و سقف",
+  "status": "estimated",
+  "source": "برآورد مفهومی، نه قیمت تأمین‌کننده",
+  "currency": "EUR",
+  "compatible": "X-01",
+  "spec": "شیشه و سقف"
+ },
+ {
+  "id": "chassis",
+  "fa": "شاسی",
+  "en": "Chassis",
+  "cat": "body",
+  "price": 22000,
+  "qty": 1,
+  "off": [
+   0,
+   0,
+   0
+  ],
+  "desc": "سازه آلومینیوم و کربن (مفهومی)",
+  "status": "estimated",
+  "source": "برآورد مفهومی، نه قیمت تأمین‌کننده",
+  "currency": "EUR",
+  "compatible": "X-01",
+  "spec": "سازه آلومینیوم و کربن (مفهومی)"
+ },
+ {
+  "id": "battery",
+  "fa": "باتری",
+  "en": "Battery pack",
+  "cat": "battery",
+  "price": 14000,
+  "qty": 1,
+  "off": [
+   0,
+   -1,
+   0
+  ],
+  "desc": "ذخیره انرژی، هدف 100kWh",
+  "status": "estimated",
+  "source": "برآورد مفهومی، نه قیمت تأمین‌کننده",
+  "currency": "EUR",
+  "compatible": "X-01",
+  "spec": "ذخیره انرژی، هدف 100kWh"
+ },
+ {
+  "id": "motor",
+  "fa": "موتورها",
+  "en": "Motors",
+  "cat": "motor",
+  "price": 4500,
+  "qty": 2,
+  "off": [
+   0,
+   0.6,
+   0
+  ],
+  "desc": "محرک چهارچرخ",
+  "status": "estimated",
+  "source": "برآورد مفهومی، نه قیمت تأمین‌کننده",
+  "currency": "EUR",
+  "compatible": "X-01",
+  "spec": "محرک چهارچرخ"
+ },
+ {
+  "id": "wheel",
+  "fa": "چرخ و لاستیک",
+  "en": "Wheels",
+  "cat": "wheels",
+  "price": 900,
+  "qty": 4,
+  "off": [
+   0,
+   0,
+   0
+  ],
+  "desc": "انتقال نیرو به جاده، 21 اینچ",
+  "status": "estimated",
+  "source": "برآورد مفهومی، نه قیمت تأمین‌کننده",
+  "currency": "EUR",
+  "compatible": "X-01",
+  "spec": "انتقال نیرو به جاده، 21 اینچ"
+ },
+ {
+  "id": "susp",
+  "fa": "تعلیق",
+  "en": "Suspension",
+  "cat": "suspension",
+  "price": 1100,
+  "qty": 4,
+  "off": [
+   0,
+   0.9,
+   0
+  ],
+  "desc": "کنترل ضربه",
+  "status": "estimated",
+  "source": "برآورد مفهومی، نه قیمت تأمین‌کننده",
+  "currency": "EUR",
+  "compatible": "X-01",
+  "spec": "کنترل ضربه"
+ },
+ {
+  "id": "brake",
+  "fa": "ترمز",
+  "en": "Brakes",
+  "cat": "brakes",
+  "price": 700,
+  "qty": 4,
+  "off": [
+   0,
+   0,
+   0
+  ],
+  "desc": "کاهش سرعت",
+  "status": "estimated",
+  "source": "برآورد مفهومی، نه قیمت تأمین‌کننده",
+  "currency": "EUR",
+  "compatible": "X-01",
+  "spec": "کاهش سرعت"
+ },
+ {
+  "id": "cool",
+  "fa": "خنک‌کاری",
+  "en": "Cooling",
+  "cat": "cooling",
+  "price": 2600,
+  "qty": 1,
+  "off": [
+   0,
+   0.4,
+   0
+  ],
+  "desc": "مدیریت دمای باتری و موتور",
+  "status": "estimated",
+  "source": "برآورد مفهومی، نه قیمت تأمین‌کننده",
+  "currency": "EUR",
+  "compatible": "X-01",
+  "spec": "مدیریت دمای باتری و موتور"
+ },
+ {
+  "id": "seat",
+  "fa": "صندلی‌ها",
+  "en": "Seats",
+  "cat": "interior",
+  "price": 1800,
+  "qty": 2,
+  "off": [
+   0,
+   1.9,
+   0
+  ],
+  "desc": "دو سرنشین",
+  "status": "estimated",
+  "source": "برآورد مفهومی، نه قیمت تأمین‌کننده",
+  "currency": "EUR",
+  "compatible": "X-01",
+  "spec": "دو سرنشین"
+ },
+ {
+  "id": "dash",
+  "fa": "داشبورد دیجیتال",
+  "en": "Dashboard",
+  "cat": "electronics",
+  "price": 2500,
+  "qty": 1,
+  "off": [
+   0,
+   1.6,
+   0
+  ],
+  "desc": "نمایش اطلاعات",
+  "status": "estimated",
+  "source": "برآورد مفهومی، نه قیمت تأمین‌کننده",
+  "currency": "EUR",
+  "compatible": "X-01",
+  "spec": "نمایش اطلاعات"
+ },
+ {
+  "id": "ecu",
+  "fa": "واحد کنترل",
+  "en": "ECU",
+  "cat": "electronics",
+  "price": 1500,
+  "qty": 2,
+  "off": [
+   0,
+   1.2,
+   0
+  ],
+  "desc": "کنترل الکترونیکی",
+  "status": "estimated",
+  "source": "برآورد مفهومی، نه قیمت تأمین‌کننده",
+  "currency": "EUR",
+  "compatible": "X-01",
+  "spec": "کنترل الکترونیکی"
+ },
+ {
+  "id": "light",
+  "fa": "چراغ LED",
+  "en": "LED lighting",
+  "cat": "lighting",
+  "price": 1600,
+  "qty": 1,
+  "off": [
+   0,
+   0.2,
+   0
+  ],
+  "desc": "روشنایی",
+  "status": "estimated",
+  "source": "برآورد مفهومی، نه قیمت تأمین‌کننده",
+  "currency": "EUR",
+  "compatible": "X-01",
+  "spec": "روشنایی"
+ },
+ {
+  "id": "door",
+  "fa": "درهای پروانه‌ای",
+  "en": "Butterfly doors",
+  "cat": "doors",
+  "price": 3200,
+  "qty": 2,
+  "off": [
+   0,
+   0.3,
+   0
+  ],
+  "desc": "ورود و خروج",
+  "status": "estimated",
+  "source": "برآورد مفهومی، نه قیمت تأمین‌کننده",
+  "currency": "EUR",
+  "compatible": "X-01",
+  "spec": "ورود و خروج"
+ },
+ {
+  "id": "safety",
+  "fa": "ایمنی (کیسه هوا)",
+  "en": "Safety kit",
+  "cat": "safety",
+  "price": 3500,
+  "qty": 1,
+  "off": [
+   0,
+   2.7,
+   0
+  ],
+  "desc": "حفاظت سرنشین (تأییدنشده)",
+  "status": "estimated",
+  "source": "برآورد مفهومی، نه قیمت تأمین‌کننده",
+  "currency": "EUR",
+  "compatible": "X-01",
+  "spec": "حفاظت سرنشین (تأییدنشده)"
+ }
+]
